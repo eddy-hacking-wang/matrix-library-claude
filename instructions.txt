@@ -1,0 +1,11 @@
+To start, we will create a matrix library in Java that allows matrices of arbitrary
+size and of doubles, and supporting these operations:
+- Creating a blank matrix where all elements are zero
+- Creating a matrix from a 2d array of doubles
+- Adding matrices, taking into account incompatible matrices
+- Multiplying matrices, taking into account incompatible matrices
+- Determinant by cofactor expansion, taking into account incompatible matrices
+- Row-major and column-major iterators
+
+For now, hold off on writing any test cases - don't have any code in the test
+directory. 
